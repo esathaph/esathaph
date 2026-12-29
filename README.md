@@ -4,7 +4,7 @@
 
 Research intern at the MANGO LLM Lab, CMKL University · AI Technology student at KMITL, Bangkok · **Open to remote work**
 
-[LinkedIn](https://www.linkedin.com/in/eakkachat-sathaphon-7959883a0/) · [Hugging Face](https://huggingface.co/Eggchad) · [GitLab](https://gitlab.com/eakkachatkao)
+**[Portfolio](https://portfolio.eakkachat-portfolio.workers.dev/)** · [LinkedIn](https://www.linkedin.com/in/eakkachat-sathaphon-7959883a0/) · [Hugging Face](https://huggingface.co/Eggchad) · [GitLab](https://gitlab.com/eakkachatkao)
 
 <img src="assets/numbers.svg" width="100%" alt="0.84 MB for a complete Thai voice on CPU. Number 1 at the GreenMind Hackathon, as a team. Thai draft acceptance length from 1.45 to 3.37. 5.4K tokens per second from a 9B model on one A100, as a team.">
 
