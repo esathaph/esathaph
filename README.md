@@ -16,7 +16,7 @@ A Thai voice in **750,633 parameters**. It reads numbers, dates and mixed Englis
 
 - Rust engine and text reader, compiled to WebAssembly
 - About 320 times faster than real time on one desktop CPU thread
-- Approved for [PyThaiTTS](https://github.com/PyThaiNLP/PyThaiTTS/pull/39), PyThaiNLP's text-to-speech library
+- Merged into [PyThaiTTS](https://github.com/PyThaiNLP/PyThaiTTS/pull/39), PyThaiNLP's text-to-speech library
 
 **New:** two voices with a choice of emotion, [Kangwan](https://huggingface.co/spaces/Eggchad/xajja-1-kangwan) and the 246K-parameter [Anu](https://huggingface.co/spaces/Eggchad/xajja-1-anu), plus the [training kit](https://github.com/esathaph/xajja-training-kit). Synthetic voices; listening judged by one person so far.
 
